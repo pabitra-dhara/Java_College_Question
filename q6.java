@@ -1,0 +1,18 @@
+//6. Write a program to check whether a number is positive, negative, or zero.
+
+import java.util.Scanner;
+
+public class q6 {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter a number:");
+        int n=sc.nextInt();
+        if(n>0){
+            System.out.println(n+"is positive number");
+        }else if(n<0){
+            System.out.println(n+"is negative number");
+        }else if(n==0){
+            System.out.println(n+"is zero");
+        }
+    }
+}
